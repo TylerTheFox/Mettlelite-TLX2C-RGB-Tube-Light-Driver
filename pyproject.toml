@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mettle-driver"
+version = "0.1.0"
+description = "Standalone Python driver for Mettle BLE stage lights (TLX2/TLX2C)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Brandan Tyler Lasley", email = "brandan@brandanlasley.com" },
+]
+keywords = ["bluetooth", "ble", "lighting", "stage-lighting", "mettle", "bluez"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Home Automation",
+    "Topic :: Multimedia",
+    "Topic :: System :: Hardware",
+]
+# No runtime dependencies — uses stdlib socket/ctypes/asyncio.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+"Protocol spec" = "https://github.com/TylerTheFox/mettle-driver/blob/main/docs/protocol.md"
+
+[project.scripts]
+mettle-set = "mettle.cli:main"
+
+[tool.setuptools]
+packages = ["mettle"]
