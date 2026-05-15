@@ -32,12 +32,6 @@ host. Verified against a real TLX2C; full byte-level protocol spec in
 ## Install
 
 ```bash
-pip install mettle-driver
-```
-
-Or from a clone:
-
-```bash
 git clone <this-repo> mettle-driver
 cd mettle-driver
 pip install -e .
